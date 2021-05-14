@@ -12,6 +12,7 @@ TODO:
 ## Color palette
 - https://colorhunt.co/palette/273238
 - https://colorhunt.co/palette/282018
+- https://colorhunt.co/palette/264502
 
 ## Inspirations
 - https://dalubwikaq.wixsite.com
